@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/AlexaMarvel">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=f9d3e0&fontSize=54&height=90&width=602&text=Hello!%20I'm%20Alexa" alt="Hai! I&#39;m Alexa" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=f9d3e0&fontSize=54&height=90&width=602&text=Hello!%20I'm%20Alexa" alt="Hello! I&#39;m Alexa" />
   </a>
 </p>
 

@@ -14,10 +14,7 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
 
 ### 🍄 Currectly Working On
 
-•
-•
-•
-•
+• Final Projects for Fall 2026
 
 ### 💻 Tech Stack
 

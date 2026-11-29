@@ -8,11 +8,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=475&height=44&lines=Computer%20Science%20%2F%20Math%20minor" alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
+### 🪴 About Me
 
 Currently a Computer Science student aspiring to be a Software Engineer some day.
 
-### 🛠️ Tech Stack
+### 💻 Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />

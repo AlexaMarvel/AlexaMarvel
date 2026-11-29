@@ -40,4 +40,3 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/AlexaMarvel">AlexaMarvel</a></i></p>

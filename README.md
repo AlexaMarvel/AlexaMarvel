@@ -12,6 +12,13 @@
 
 Currently a Computer Science student aspiring to be a Software Engineer some day.
 
+### 🍄 Currectly Working On
+
+•
+•
+•
+•
+
 ### 💻 Tech Stack
 
 <p align="left">

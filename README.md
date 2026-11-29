@@ -33,8 +33,6 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
   <a href="https://linkedin.com/in/AlexaMarvel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-### 📊 GitHub Stats
-
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AlexaMarvel&layout=compact&theme=tokyonight&title_color=f9d3e0&icon_color=f9d3e0&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>

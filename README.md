@@ -27,12 +27,6 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
-### ✉️ Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/AlexaMarvel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AlexaMarvel&layout=compact&theme=tokyonight&title_color=f9d3e0&icon_color=f9d3e0&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>

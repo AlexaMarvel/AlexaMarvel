@@ -39,11 +39,5 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AlexaMarvel&layout=compact&theme=tokyonight&title_color=f9d3e0&icon_color=f9d3e0&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=AlexaMarvel&bg_color=00000000&color=f9d3e0&line=f9d3e0&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/AlexaMarvel">AlexaMarvel</a></i></p>

@@ -27,7 +27,7 @@ Currently a Computer Science student aspiring to be a Software Engineer some day
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
-### 🔗 Connect With Me
+### ✉️ Connect With Me
 
 <p align="left">
   <a href="https://linkedin.com/in/AlexaMarvel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
